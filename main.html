@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Landing Page</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#111827;
+      color:white;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:28px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-size:16px;
+    }
+
+    nav a:hover{
+      color:#38bdf8;
+    }
+
+    /* Hero Section */
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:60px 80px;
+      background:white;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .hero-text h2{
+      font-size:48px;
+      margin-bottom:20px;
+      color:#111827;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      margin-bottom:25px;
+      color:#555;
+    }
+
+    .hero-text button{
+      padding:14px 28px;
+      border:none;
+      background:#2563eb;
+      color:white;
+      font-size:16px;
+      border-radius:8px;
+      cursor:pointer;
+    }
+
+    .hero-text button:hover{
+      background:#1d4ed8;
+    }
+
+    .hero-image{
+      flex:1;
+      min-width:300px;
+      text-align:center;
+    }
+
+    .hero-image img{
+      width:90%;
+      max-width:450px;
+      border-radius:12px;
+      object-fit:cover;
+    }
+
+    /* Features */
+
+    .features{
+      padding:60px 50px;
+      text-align:center;
+    }
+
+    .features h2{
+      font-size:36px;
+      margin-bottom:40px;
+    }
+
+    .feature-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#2563eb;
+    }
+
+    .card p{
+      color:#666;
+    }
+
+    /* Product Section */
+
+    .products{
+      padding:60px 50px;
+      background:white;
+    }
+
+    .products h2{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:36px;
+    }
+
+    .product-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .product-card{
+      background:#f9fafb;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .product-card:hover{
+      transform:scale(1.03);
+    }
+
+    .product-card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .product-info{
+      padding:20px;
+      text-align:center;
+    }
+
+    .product-info h3{
+      margin-bottom:10px;
+    }
+
+    .product-info p{
+      margin-bottom:15px;
+      color:#666;
+    }
+
+    .product-info button{
+      padding:10px 20px;
+      border:none;
+      background:#10b981;
+      color:white;
+      border-radius:6px;
+      cursor:pointer;
+    }
+
+    .product-info button:hover{
+      background:#059669;
+    }
+
+    /* Footer */
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:15px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+    <h1>TechStore</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Features</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+      <h2>Smart Products For Smart Life</h2>
+
+      <p>
+        Discover modern gadgets with premium quality,
+        elegant design, and amazing performance.
+      </p>
+
+      <button>Shop Now</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000"
+        alt="Product Image">
+    </div>
+
+  </section>
+
+  <!-- Features -->
+
+  <section class="features">
+
+    <h2>Why Choose Us?</h2>
+
+    <div class="feature-container">
+
+      <div class="card">
+        <h3>Premium Quality</h3>
+        <p>Top-quality products designed with modern technology and durability.</p>
+      </div>
+
+      <div class="card">
+        <h3>Fast Delivery</h3>
+        <p>Get your products delivered quickly and safely to your doorstep.</p>
+      </div>
+
+      <div class="card">
+        <h3>24/7 Support</h3>
+        <p>Friendly customer support available anytime for your assistance.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Products -->
+
+  <section class="products">
+
+    <h2>Popular Products</h2>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000" alt="">
+
+        <div class="product-info">
+          <h3>Running Shoes</h3>
+          <p>Comfortable and stylish sports shoes.</p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1000" alt="">
+
+        <div class="product-info">
+          <h3>Smart Watch</h3>
+          <p>Track fitness and notifications easily.</p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000" alt="">
+
+        <div class="product-info">
+          <h3>Wireless Headphones</h3>
+          <p>Enjoy crystal clear sound quality.</p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+    <p>© 2026 TechStore. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
